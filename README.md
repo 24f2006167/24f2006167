@@ -1,14 +1,22 @@
 <div align="center">
 
 <!-- ══════════════════════════════════════════════════════════
-     HERO — ANIMATED CAPSULE RENDER WAVE HEADER
+     HERO — ANIMATED CAPSULE RENDER WAVE HEADER (DARK & LIGHT)
 ═══════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0f172a,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f8fafc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling" width="100%" alt="Header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e0f2fe,50:bae6fd,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=0f172a&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling"/>
+  <img alt="Shitanshu Chaurasiya Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling" width="100%"/>
+</picture>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications)](https://github.com/24f2006167)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
+</picture>
 
 <br/>
 
@@ -65,9 +73,13 @@ const shitanshu = {
 };
 ```
 
-<img src="assets/systems-pipeline.svg" width="100%" alt="Animated End-to-End Engineering Pipeline"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/systems-pipeline-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/systems-pipeline.svg"/>
+  <img alt="End-to-End Engineering Pipeline" src="assets/systems-pipeline.svg" width="100%"/>
+</picture>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## ⚡ Quick Highlights
 
@@ -195,7 +207,7 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 📁 All Projects
 
@@ -249,7 +261,7 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 🛠️ Tech Stack & Skills
 
@@ -266,17 +278,25 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="assets/dashboard.svg" width="100%" alt="Animated GitHub Analytics Dashboard"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard.svg"/>
+  <img alt="Animated GitHub Analytics Dashboard" src="assets/dashboard.svg" width="100%"/>
+</picture>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=24f2006167&theme=tokyonight&hide_border=true&background=0B1221&date_format=j%20M%5B%20Y%5D&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8" alt="GitHub Streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=24f2006167&theme=tokyonight&hide_border=true&background=0D1117&date_format=j%20M%5B%20Y%5D&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=24f2006167&theme=default&hide_border=true&background=FFFFFF&date_format=j%20M%5B%20Y%5D&ring=0969DA&fire=0D9488&currStreakLabel=0969DA&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A"/>
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=24f2006167&theme=default&hide_border=true&background=FFFFFF&date_format=j%20M%5B%20Y%5D&ring=0969DA&fire=0D9488&currStreakLabel=0969DA"/>
+</picture>
 
 </div>
 
@@ -302,7 +322,7 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 🤝 Let's Connect
 
@@ -319,7 +339,7 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 🎮 Contribution Snake
 
@@ -365,6 +385,10 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shitanshu-chaurasiya-417009339)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0f172a,100:060913&height=115&section=footer&reversal=true&animation=twinkling" width="100%" alt="Footer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:161b22,100:0d1117&height=115&section=footer&reversal=true&animation=twinkling"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:bae6fd,100:e0f2fe&height=115&section=footer&reversal=true&animation=twinkling"/>
+  <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:161b22,100:0d1117&height=115&section=footer&reversal=true&animation=twinkling" width="100%"/>
+</picture>
 
 </div>

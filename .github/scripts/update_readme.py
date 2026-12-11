@@ -32,6 +32,7 @@ from typing import Any
 USERNAME = os.environ.get("GITHUB_USER", "24f2006167")
 README_PATH = Path(__file__).resolve().parents[2] / "README.md"
 DASHBOARD_PATH = README_PATH.parent / "assets" / "dashboard.svg"
+DASHBOARD_DARK_PATH = README_PATH.parent / "assets" / "dashboard-dark.svg"
 GRAPHQL_URL = "https://api.github.com/graphql"
 
 WINDOW_DAYS = 364
@@ -411,12 +412,42 @@ def build_dashboard_svg(
     public_repos: list[dict[str, Any]],
     contrib: dict[str, Any],
     now: datetime,
+    theme: str = "dark",
 ) -> str:
     width, height = 880, 320
     commits = contrib["totalCommitContributions"]
     total_contribs = contrib["contributionCalendar"]["totalContributions"]
     months = monthly_contributions(contrib, now)
     langs = language_totals(public_repos)
+
+    if theme == "light":
+        bg = "#f6f8fa"
+        card_bg = "#ffffff"
+        border = "#d0d7de"
+        ink = "#1f2328"
+        ink_mid = "#31363b"
+        muted = "#57606a"
+        subtle = "#6e7781"
+        accent = "#0969da"
+        accent2 = "#0d9488"
+        bar_active = "#8c959f"
+        bar_empty = "#eaeef2"
+        track_bg = "#eaeef2"
+        lang_colors = ["#0969da", "#0d9488", "#6366f1", "#6e7781", "#8c959f"]
+    else:
+        bg = "#0d1117"
+        card_bg = "#161b22"
+        border = "#30363d"
+        ink = "#f0f6fc"
+        ink_mid = "#c9d1d9"
+        muted = "#8b949e"
+        subtle = "#8b949e"
+        accent = "#38bdf8"
+        accent2 = "#2dd4bf"
+        bar_active = "#3b434d"
+        bar_empty = "#21262d"
+        track_bg = "#21262d"
+        lang_colors = ["#38bdf8", "#2dd4bf", "#818cf8", "#8b949e", "#484f58"]
 
     kpis = [
         ("Public repositories", f"{public_count:,}", "owned non-fork"),
@@ -429,11 +460,11 @@ def build_dashboard_svg(
     mono = "'IBM Plex Mono','JetBrains Mono','SF Mono',Menlo,Consolas,monospace"
 
     out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub engineering activity dashboard">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub engineering activity dashboard ({escape(theme)})">',
         "  <defs>",
-        '    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>',
-        '    <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.95"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>',
-        '    <clipPath id="dash-clip"><rect width="880" height="320" rx="12"/></clipPath>',
+        f'    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{accent}"/><stop offset="1" stop-color="{accent2}"/></linearGradient>',
+        f'    <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{accent}" stop-opacity="0"/><stop offset="0.5" stop-color="{accent}" stop-opacity="0.9"/><stop offset="1" stop-color="{accent2}" stop-opacity="0"/></linearGradient>',
+        f'    <clipPath id="dash-clip"><rect width="{width}" height="{height}" rx="12"/></clipPath>',
         "  </defs>",
         "  <style>",
         "    .rise { animation: rise 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both; }",
@@ -451,15 +482,15 @@ def build_dashboard_svg(
         "    @media (prefers-reduced-motion: reduce) { .rise, .grow-x, .grow-y, .pulse, .peak-glow, .sweep { animation: none; opacity: 1; transform: none; } }",
         "  </style>",
         '  <g clip-path="url(#dash-clip)">',
-        f'  <rect width="{width}" height="{height}" rx="12" fill="#0b1221"/>',
+        f'  <rect width="{width}" height="{height}" rx="12" fill="{bg}"/>',
         f'  <rect x="24" y="0" width="{width - 48}" height="2" rx="1" fill="url(#accent-line)" fill-opacity="0.35"/>',
         '  <rect class="sweep" x="0" y="0" width="200" height="2" fill="url(#sweep-grad)"/>',
         # Header
-        '  <circle class="pulse" cx="32" cy="30" r="4" fill="#2dd4bf"/>',
-        f'  <text x="46" y="34" fill="#f8fafc" font-family="{sans}" font-size="14" font-weight="600">GitHub Activity</text>',
-        f'  <text x="160" y="34" fill="#64748b" font-family="{sans}" font-size="13">·  Last 12 months</text>',
-        f'  <text x="{width - 24}" y="34" fill="#94a3b8" font-family="{mono}" font-size="12" text-anchor="end">@{escape(USERNAME)}</text>',
-        f'  <line x1="24" y1="48" x2="{width - 24}" y2="48" stroke="#1e293b" stroke-width="1"/>',
+        f'  <circle class="pulse" cx="32" cy="30" r="4" fill="{accent2}"/>',
+        f'  <text x="46" y="34" fill="{ink}" font-family="{sans}" font-size="14" font-weight="600">GitHub Activity</text>',
+        f'  <text x="160" y="34" fill="{muted}" font-family="{sans}" font-size="13">·  Last 12 months</text>',
+        f'  <text x="{width - 24}" y="34" fill="{muted}" font-family="{mono}" font-size="12" text-anchor="end">@{escape(USERNAME)}</text>',
+        f'  <line x1="24" y1="48" x2="{width - 24}" y2="48" stroke="{border}" stroke-width="1"/>',
     ]
 
     # 4 KPI Cards
@@ -469,10 +500,10 @@ def build_dashboard_svg(
         delay = 0.08 + i * 0.09
         out += [
             f'  <g class="rise" style="animation-delay:{delay:.2f}s">',
-            f'    <rect x="{x}" y="64" width="{card_w}" height="74" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>',
-            f'    <text x="{x + 14}" y="84" fill="#94a3b8" font-family="{sans}" font-size="11.5">{escape(label)}</text>',
-            f'    <text x="{x + 14}" y="111" fill="#f8fafc" font-family="{sans}" font-size="22" font-weight="700">{escape(val)}</text>',
-            f'    <text x="{x + 14}" y="128" fill="#64748b" font-family="{mono}" font-size="10.5">{escape(sub)}</text>',
+            f'    <rect x="{x}" y="64" width="{card_w}" height="74" rx="8" fill="{card_bg}" stroke="{border}" stroke-width="1"/>',
+            f'    <text x="{x + 14}" y="84" fill="{muted}" font-family="{sans}" font-size="11.5">{escape(label)}</text>',
+            f'    <text x="{x + 14}" y="111" fill="{ink}" font-family="{sans}" font-size="22" font-weight="700">{escape(val)}</text>',
+            f'    <text x="{x + 14}" y="128" fill="{subtle}" font-family="{mono}" font-size="10.5">{escape(sub)}</text>',
             "  </g>",
         ]
 
@@ -480,9 +511,9 @@ def build_dashboard_svg(
     peak_label, peak_val = max(months, key=lambda kv: kv[1]) if months else ("—", 0)
     max_val = max((v for _, v in months), default=1) or 1
     out += [
-        f'  <text x="24" y="168" fill="#cbd5e1" font-family="{sans}" font-size="12.5" font-weight="600">Monthly contributions</text>',
-        f'  <text x="434" y="168" fill="#38bdf8" font-family="{mono}" font-size="11" text-anchor="end">Peak: {escape(peak_label)} ({peak_val})</text>',
-        '  <line x1="24" y1="276" x2="434" y2="276" stroke="#1e293b" stroke-width="1"/>',
+        f'  <text x="24" y="168" fill="{ink_mid}" font-family="{sans}" font-size="12.5" font-weight="600">Monthly contributions</text>',
+        f'  <text x="434" y="168" fill="{accent}" font-family="{mono}" font-size="11" text-anchor="end">Peak: {escape(peak_label)} ({peak_val})</text>',
+        f'  <line x1="24" y1="276" x2="434" y2="276" stroke="{border}" stroke-width="1"/>',
     ]
 
     bar_w, bar_gap, max_bar_h = 22, 12, 82
@@ -492,26 +523,25 @@ def build_dashboard_svg(
         bh = max(4, round((count / max_val) * max_bar_h)) if count > 0 else 2
         by = base_y - bh
         is_peak = count == peak_val and count > 0
-        fill = "#38bdf8" if is_peak else ("#334155" if count > 0 else "#1e293b")
+        fill = accent if is_peak else (bar_active if count > 0 else bar_empty)
         bdelay = 0.25 + i * 0.04
         bar_cls = "grow-y peak-glow" if is_peak else "grow-y"
         out.append(
             f'  <rect class="{bar_cls}" style="animation-delay:{bdelay:.2f}s" x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="3" fill="{fill}"/>'
         )
         if is_peak:
-            out.append(f'  <circle class="pulse" cx="{bx + bar_w / 2:.1f}" cy="{by - 8}" r="3" fill="#2dd4bf"/>')
-        label_fill = "#cbd5e1" if is_peak else "#64748b"
+            out.append(f'  <circle class="pulse" cx="{bx + bar_w / 2:.1f}" cy="{by - 8}" r="3" fill="{accent2}"/>')
+        label_fill = ink_mid if is_peak else subtle
         out.append(
             f'  <text x="{bx + bar_w / 2:.1f}" y="292" fill="{label_fill}" font-family="{mono}" font-size="10" text-anchor="middle">{escape(m_label[0])}</text>'
         )
 
     # Right panel: Top languages
     out += [
-        '  <line x1="451" y1="156" x2="451" y2="296" stroke="#1e293b" stroke-width="1"/>',
-        f'  <text x="468" y="168" fill="#cbd5e1" font-family="{sans}" font-size="12.5" font-weight="600">Top languages</text>',
-        f'  <text x="856" y="168" fill="#64748b" font-family="{mono}" font-size="11" text-anchor="end">code volume</text>',
+        f'  <line x1="451" y1="156" x2="451" y2="296" stroke="{border}" stroke-width="1"/>',
+        f'  <text x="468" y="168" fill="{ink_mid}" font-family="{sans}" font-size="12.5" font-weight="600">Top languages</text>',
+        f'  <text x="856" y="168" fill="{subtle}" font-family="{mono}" font-size="11" text-anchor="end">code volume</text>',
     ]
-    lang_colors = ["#38bdf8", "#2dd4bf", "#818cf8", "#64748b", "#475569"]
     track_x, track_w = 562, 232
     for i, (lang_name, share) in enumerate(langs):
         ly = 188 + i * 22
@@ -520,15 +550,15 @@ def build_dashboard_svg(
         ldelay = 0.35 + i * 0.08
         out += [
             f'  <g class="rise" style="animation-delay:{ldelay:.2f}s">',
-            f'    <text x="468" y="{ly + 9}" fill="#cbd5e1" font-family="{sans}" font-size="12">{escape(lang_name)}</text>',
-            f'    <rect x="{track_x}" y="{ly}" width="{track_w}" height="7" rx="3.5" fill="#1e293b"/>',
+            f'    <text x="468" y="{ly + 9}" fill="{ink_mid}" font-family="{sans}" font-size="12">{escape(lang_name)}</text>',
+            f'    <rect x="{track_x}" y="{ly}" width="{track_w}" height="7" rx="3.5" fill="{track_bg}"/>',
             f'    <rect class="grow-x" style="animation-delay:{ldelay + 0.15:.2f}s" x="{track_x}" y="{ly}" width="{fill_w:.1f}" height="7" rx="3.5" fill="{color}"/>',
-            f'    <text x="856" y="{ly + 9}" fill="#94a3b8" font-family="{mono}" font-size="11.5" text-anchor="end">{share * 100:.1f}%</text>',
+            f'    <text x="856" y="{ly + 9}" fill="{muted}" font-family="{mono}" font-size="11.5" text-anchor="end">{share * 100:.1f}%</text>',
             "  </g>",
         ]
 
     out.append("  </g>")
-    out.append(f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="none" stroke="#1e293b" stroke-width="1"/>')
+    out.append(f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="none" stroke="{border}" stroke-width="1"/>')
     out.append("</svg>")
     return "\n".join(out) + "\n"
 
@@ -801,11 +831,13 @@ def main() -> int:
     for tag, body in sections.items():
         readme = replace_section(readme, tag, body)
 
-    dashboard = build_dashboard_svg(public_count, active_count, public_repos, contrib, now)
-    previous_dash = DASHBOARD_PATH.read_text(encoding="utf-8") if DASHBOARD_PATH.exists() else ""
+    dashboard_light = build_dashboard_svg(public_count, active_count, public_repos, contrib, now, theme="light")
+    dashboard_dark = build_dashboard_svg(public_count, active_count, public_repos, contrib, now, theme="dark")
+    previous_light = DASHBOARD_PATH.read_text(encoding="utf-8") if DASHBOARD_PATH.exists() else ""
+    previous_dark = DASHBOARD_DARK_PATH.read_text(encoding="utf-8") if DASHBOARD_DARK_PATH.exists() else ""
 
-    if readme == original and dashboard == previous_dash:
-        print("README.md and assets/dashboard.svg are already up to date.")
+    if readme == original and dashboard_light == previous_light and dashboard_dark == previous_dark:
+        print("README.md and dashboard SVGs are already up to date.")
         return 0
 
     stamp = (
@@ -819,7 +851,8 @@ def main() -> int:
         return 0
 
     DASHBOARD_PATH.parent.mkdir(parents=True, exist_ok=True)
-    DASHBOARD_PATH.write_text(dashboard, encoding="utf-8")
+    DASHBOARD_PATH.write_text(dashboard_light, encoding="utf-8")
+    DASHBOARD_DARK_PATH.write_text(dashboard_dark, encoding="utf-8")
     README_PATH.write_text(readme, encoding="utf-8")
     print(
         f"Synced profile: {public_count} public repos, {active_count} active (12 mo), "
