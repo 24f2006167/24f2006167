@@ -4,31 +4,33 @@
      HERO — ANIMATED CAPSULE RENDER WAVE HEADER
 ═══════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0f172a,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f8fafc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling" width="100%" alt="Header"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=720&lines=🚀+Building+Production+AI+%26+ML+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;⚡+Next.js+16+%7C+FastAPI+%7C+PyTorch+%7C+Docker;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications)](https://github.com/24f2006167)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications)](https://github.com/24f2006167)
 
 <br/>
 
 <!-- Social Links Row -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://shitanshu-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shitanshu-chaurasiya-417009339)
 [![HuggingFace](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge&logoColor=black)](https://huggingface.co/Shitanshu06)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:24f2006167@ds.study.iitm.ac.in)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24f2006167)
 
 <br/>
 
 <!-- Quick Stats Row -->
-![Profile Views](https://komarev.com/ghpvc/?username=24f2006167&color=7c3aed&style=flat-square&label=PROFILE+VIEWS)
+<!-- STATS_TOP:START -->
+![Profile Views](https://komarev.com/ghpvc/?username=24f2006167&color=0284c7&style=flat-square&label=PROFILE+VIEWS)
 &nbsp;
-![Repos](https://img.shields.io/badge/PUBLIC%20REPOS-30-7c3aed?style=flat-square)
+![Repos](https://img.shields.io/badge/PUBLIC%20REPOS-31-0284c7?style=flat-square)
 &nbsp;
-![Commits 2026](https://img.shields.io/badge/COMMITS%202026-191+-7c3aed?style=flat-square)
+![Commits 2026](https://img.shields.io/badge/COMMITS%20(12%20MO)-205-0284c7?style=flat-square)
 &nbsp;
-![Contributions](https://img.shields.io/badge/CONTRIBUTIONS%202026-252-7c3aed?style=flat-square)
+![Contributions](https://img.shields.io/badge/CONTRIBUTIONS%20(12%20MO)-235-0284c7?style=flat-square)
+<!-- STATS_TOP:END -->
 
 </div>
 
@@ -40,24 +42,32 @@
 const shitanshu = {
   name        : "Shitanshu Chaurasiya",
   handle      : "@24f2006167",
-  education   : "BS Data Science & Applications — IIT Madras 🎓",
-  location    : "India 🇮🇳",
-  focus       : ["Full-Stack AI Systems", "NLP / Transformer Fine-tuning", "Production ML"],
-  flagship    : ["JobFit AI — Live Resume Matcher & ATS Scanner", "Nexvora — AI Career Platform"],
+  portfolio   : "https://shitanshu-portfolio.vercel.app",
+  education   : "BS Data Science & Applications — IIT Madras (Expected 2028) 🎓",
+  location    : "Mumbai, India 🇮🇳",
+  focus       : ["AI / ML Systems", "NLP & Transformer Fine-tuning", "Full-Stack & 3D Web"],
+  flagship    : [
+    "JobFit AI — Hybrid RRF Resume Matcher & 4-Pillar ATS Scanner",
+    "Nexvora — AI Career Platform & 1,000+ Problem Coding Judge",
+    "Smart MCQ Solver — Fine-tuned DeBERTa-v3 (MAP@3: 1.0000)",
+    "MentorBridge — IITM BS 1:1 Mentorship Platform (Private)",
+  ],
   achievement : "DeBERTa-v3 MCQ Solver | MAP@3 Score: 1.0000 🏆 (Perfect)",
   stack : {
-    languages : ["Python 79.49%", "TypeScript", "JavaScript", "SQL", "C++"],
-    backend   : ["FastAPI", "PostgreSQL", "Redis", "pgvector", "JWT Auth"],
-    frontend  : ["Next.js 16", "React 19", "Tailwind CSS", "Three.js"],
-    ml        : ["PyTorch", "Transformers", "HuggingFace", "Gradio 5.x", "scikit-learn"],
-    devops    : ["Docker", "GitHub Actions", "Vercel", "Linux", "CI/CD"],
+    languages : ["Python", "TypeScript", "JavaScript", "SQL", "C++"],
+    backend   : ["FastAPI", "Flask", "PostgreSQL", "pgvector", "Redis", "Supabase"],
+    frontend  : ["Next.js 16", "React 19", "Vue 3", "Tailwind CSS", "Three.js", "Phaser 3"],
+    ml        : ["PyTorch", "Transformers", "LightGBM", "HuggingFace", "Gradio 5.x", "scikit-learn"],
+    devops    : ["Docker", "Playwright", "GitHub Actions", "Vercel", "Linux", "CI/CD"],
   },
-  learning    : ["LLM Fine-tuning", "RAG Architectures", "Vector Databases"],
-  funFact     : "I build the ML model AND ship the frontend to demo it 🚀",
+  exploring   : ["LLM Fine-tuning", "RAG Architectures", "Event-Driven Simulation"],
+  funFact     : "I train the ML model, build the backend, AND ship the 3D/interactive UI 🚀",
 };
 ```
 
----
+<img src="assets/systems-pipeline.svg" width="100%" alt="Animated End-to-End Engineering Pipeline"/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## ⚡ Quick Highlights
 
@@ -66,35 +76,35 @@ const shitanshu = {
 <td width="50%" valign="top">
 
 ### 🎓 Education
-**IIT Madras** — BS in Data Science & Applications  
+**IIT Madras** — BS in Data Science & Applications *(2024 – 2028)*  
 One of India's premier STEM institutions  
-Core: ML, Statistics, Algorithms, System Design
+Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 ### 🏆 Key Achievements
 - 🥇 DeBERTa-v3 MCQ Solver — **MAP@3: 1.0000** (Perfect Score)
-- 🚀 **30 public repos**, **252 contributions** in 2026
-- 🤖 Live AI apps deployed on **Vercel + HuggingFace Spaces**
-- 📊 **Python dominant** (79.49%) across all repositories
+- 🌐 Shipped **6+ live apps** across **Vercel + HuggingFace Spaces**
+- 🎮 Built **Core Fusion** (certification-ready YouTube Playables Phaser 3 game)
+- 🧪 Engineered **213 Pytest + 24 Playwright E2E tests** on MentorBridge
 
 </td>
 <td width="50%" valign="top">
 
-### 🛠️ Currently Building
+### 🛠️ Featured Systems
 
 ```
-┌─────────────────────────────────────────┐
-│  💼 JobFit AI                           │
-│     Resume ↔ Job Matcher | ATS Scanner  │
-│     Hybrid RRF · BM25 + pgvector        │
-├─────────────────────────────────────────┤
-│  🚀 Nexvora Career Platform             │
-│     1,000+ DSA Problems | Mock Interview│
-│     34-Day Curriculum | 6 Role Roadmaps │
-├─────────────────────────────────────────┤
-│  🧠 Smart MCQ Solver                    │
-│     DeBERTa-v3-large | MAP@3: 1.0000    │
-│     PyTorch · Gradio 5.x · HuggingFace  │
-└─────────────────────────────────────────┘
+┌──────────────────────────────────────────────┐
+│  💼 JobFit AI & 🚀 Nexvora                   │
+│     Hybrid RRF ATS | 1,000+ DSA Coding Judge │
+├──────────────────────────────────────────────┤
+│  🧠 Smart MCQ Solver                         │
+│     DeBERTa-v3-large | MAP@3: 1.0000         │
+├──────────────────────────────────────────────┤
+│  🌐 3D WebGL Portfolio & 🕹️ Arcade Tracker   │
+│     Next.js 16.5 · React Three Fiber         │
+├──────────────────────────────────────────────┤
+│  🤝 MentorBridge (Private) & 🎮 Core Fusion  │
+│     LightGBM + BM25 | YT Playables Phaser 3  │
+└──────────────────────────────────────────────┘
 ```
 
 </td>
@@ -107,9 +117,20 @@ Core: ML, Statistics, Algorithms, System Design
 
 <div align="center">
 
+### 🌐 Engineering Portfolio — Interactive 3D WebGL Workbench
+
+[![Live Site](https://img.shields.io/badge/▲%20LIVE%20SITE-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://shitanshu-portfolio.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24f2006167/shitanshu-portfolio)
+
+> Interactive 5-stage engineering workbench featuring **React Three Fiber** 3D visuals, a `/lab` pipeline simulator for DeBERTa-v3 & Hybrid RRF, SSG case studies, and `/architecture` telemetry.
+
+`Next.js 16.5` `React 19` `Three.js` `React Three Fiber` `Framer Motion` `Tailwind v4` `TypeScript`
+
+---
+
 ### 🎯 JobFit AI — Resume Matcher & 4-Pillar ATS Engine
 
-[![Live App](https://img.shields.io/badge/▲%20LIVE%20APP-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jobfit-ai-gilt.vercel.app)
+[![Live App](https://img.shields.io/badge/▲%20LIVE%20APP-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://jobfit-ai-gilt.vercel.app)
 [![GitHub Repo](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24f2006167/jobfit-ai)
 
 > AI resume matching engine with **Hybrid RRF** (BM25 + Dense Vector Search), **4-Pillar ATS Scanner** (0–100), Google XYZ bullet enhancer, skill gap explainability & job-to-resume alignment reports.
@@ -118,14 +139,14 @@ Core: ML, Statistics, Algorithms, System Design
 
 ---
 
-### 🌐 Nexvora — AI Developer Career Platform
+### 🚀 Nexvora — AI Developer Career Platform
 
-[![Live App](https://img.shields.io/badge/▲%20LIVE%20APP-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://career-platform-backend.vercel.app)
+[![Live App](https://img.shields.io/badge/▲%20LIVE%20APP-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://career-platform-backend.vercel.app)
 [![GitHub Repo](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24f2006167/career-platform-backend)
 
-> End-to-end AI-powered career platform — **1,000+ coding problem online judge**, **34-day DSA curriculum**, 6 role-specific roadmaps (FAANG-ready), mock interview suite, Monaco code editor with real-time execution.
+> End-to-end AI-powered career platform — **1,000+ coding problem online judge**, **34-day DSA curriculum**, 6 role-specific roadmaps, mock interview suite, and embedded Monaco code editor with real-time execution.
 
-`Next.js 16` `React 19` `FastAPI` `PostgreSQL` `Monaco Editor` `JWT Auth` `TypeScript`
+`Next.js 16` `React 19` `FastAPI` `PostgreSQL 16` `Monaco Editor` `JWT Auth` `TypeScript`
 
 ---
 
@@ -134,9 +155,19 @@ Core: ML, Statistics, Algorithms, System Design
 [![Live HF Space](https://img.shields.io/badge/🤗%20LIVE%20SPACE-FFD21E?style=for-the-badge&logoColor=black)](https://huggingface.co/spaces/Shitanshu06/smart-mcq-solver)
 [![GitHub Repo](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24f2006167/Smart-MCQ-Solver-DeBERTa)
 
-> High-performance multi-model MCQ answering engine — fine-tuned **DeBERTa-v3-large (0.4B)** and base (0.2B), contextual ensemble reasoning, achieving **perfect MAP@3 = 1.0000** on IIT Madras TDS evaluation.
+> High-performance multi-model MCQ answering engine — fine-tuned **DeBERTa-v3-large (0.4B)** and **base (0.2B)** contextual ensemble achieving **perfect MAP@3 = 1.0000** on the IIT Madras TDS evaluation.
 
 `PyTorch` `Transformers` `DeBERTa-v3` `Gradio 5.x` `HuggingFace` `NLP` `Python`
+
+---
+
+### 🎮 Core Fusion — YouTube Playables Physics Merge Game
+
+[![Play Live](https://img.shields.io/badge/PLAY%20LIVE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://core-fusion-nine.vercel.app)
+
+> Certification-ready HTML5 physics drop-and-merge puzzle game built with **Phaser 3.86**, **Vite**, and **YouTube Playables SDK v1** — featuring 11 elemental tiers, combo multipliers, procedural Web Audio synth, and cloud persistence.
+
+`Phaser 3.86` `Vite` `JavaScript` `YouTube Playables SDK v1` `Web Audio API`
 
 ---
 
@@ -145,31 +176,80 @@ Core: ML, Statistics, Algorithms, System Design
 [![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-0070F3?style=for-the-badge&logo=vercel&logoColor=white)](https://googlearcadepointscalculator.vercel.app)
 [![GitHub Repo](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24f2006167/Arcade-Tracker)
 
-> Google Skills Arcade progress tracker with an immersive **3D hex-node globe** hero section built using React Three Fiber & Three.js, real-time Supabase sync, and animated point breakdowns.
+> Google Skills Arcade progress tracker with an immersive **3D hex-node globe** hero section built using React Three Fiber & Three.js, Supabase snapshot sync, and animated point breakdowns.
 
-`Next.js` `Three.js` `React Three Fiber` `Supabase` `TypeScript`
+`Next.js 14` `Three.js` `React Three Fiber` `Supabase` `TypeScript`
+
+---
+
+### 🤝 MentorBridge — 1:1 Mentorship Platform (IIT Madras BS)
+
+![Private Project](https://img.shields.io/badge/🔒_Private-College_Project-475569?style=for-the-badge)
+
+> Structured 1:1 mentorship platform for IIT Madras BS students — **LightGBM + BM25 ML matching**, Supabase Auth + PostgreSQL RLS, **TOTP 2FA**, Groq AI assistant, session tracking, and **213 Pytest + 24 Playwright E2E** tests.
+
+`Vue 3.5` `TypeScript 6` `FastAPI` `Supabase` `LightGBM` `Redis` `Playwright` `Docker`
+
+<!-- AUTO_FEATURED:START -->
+<!-- AUTO_FEATURED:END -->
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📁 All Projects
 
-| # | Project | Domain | Tech Stack | Status |
-|---|---------|--------|-----------|--------|
-| 🎯 | **[JobFit AI](https://github.com/24f2006167/jobfit-ai)** | AI / NLP / Full-Stack | Next.js · FastAPI · pgvector · Redis | 🟢 Live |
-| 🌐 | **[Nexvora Career Platform](https://github.com/24f2006167/career-platform-backend)** | Full-Stack / AI / DSA | Next.js 16 · FastAPI · PostgreSQL | 🟢 Live |
-| 🧠 | **[Smart MCQ Solver DeBERTa](https://github.com/24f2006167/Smart-MCQ-Solver-DeBERTa)** | NLP / Deep Learning | PyTorch · DeBERTa-v3-large · Gradio | 🟢 Live |
-| 🤖 | **[MCQ Solver DeBERTa-v3-base](https://github.com/24f2006167/Smart-MCQ-Solver-DeBERTa-v3-base)** | NLP / ML Research | PyTorch · Transformers | 🔬 Research |
-| 🕹️ | **[Arcade Tracker](https://github.com/24f2006167/Arcade-Tracker)** | 3D Viz / Full-Stack | Three.js · Supabase · Next.js | 🟢 Live |
-| ⚙️ | **[TDS GA7 Release Gate](https://github.com/24f2006167/tds-ga7-release-gate)** | MLOps / CI-CD | Python · Shell · GitHub Actions | 🟡 Course |
-| 📊 | **[Marketing Customer Segmentation](https://github.com/24f2006167/marketing-customer-segmentation-dashboard)** | Data Science | Python · Pandas · Matplotlib | ✅ Complete |
-| 🛒 | **[Retail Sales Analytics](https://github.com/24f2006167/retail-sales-analytics)** | Data Analysis | Python · Jupyter · Seaborn | ✅ Complete |
-| 🚗 | **[Vehicle Parking App V2](https://github.com/24f2006167/Vehicle_parking_app_V2)** | Full-Stack Web | Python · Flask · APIs | 🟢 Live |
-| 🅿️ | **[Vehicle Parking App](https://github.com/24f2006167/vehicle-parking-app)** | Web App | Python · Flask · HTML | ✅ Complete |
-| 💬 | **[Comment Category Prediction](https://github.com/24f2006167/comment-category-prediction)** | NLP / ML | Python · scikit-learn | ✅ Complete |
+<!-- ALL_PROJECTS:START -->
+| # | Project | Domain | Tech Stack | Links | Status |
+|---|---------|--------|------------|-------|--------|
+| 🌐 | **Engineering Portfolio** | 3D WebGL / Showcase | Next.js 16.5 · React 19 · R3F · Three.js | [Live](https://shitanshu-portfolio.vercel.app) · [Code](https://github.com/24f2006167/shitanshu-portfolio) | 🟢 Live |
+| 🎯 | **JobFit AI** | AI / NLP / Full-Stack | Next.js 14 · FastAPI · pgvector · Redis | [Live](https://jobfit-ai-gilt.vercel.app) · [Code](https://github.com/24f2006167/jobfit-ai) | 🟢 Live |
+| 🚀 | **Nexvora Career Platform** | Full-Stack / Online Judge | Next.js 16 · FastAPI · PostgreSQL 16 | [Live](https://career-platform-backend.vercel.app) · [Code](https://github.com/24f2006167/career-platform-backend) | 🟢 Live |
+| 🧠 | **Smart MCQ Solver (DeBERTa-v3)** | NLP / Deep Learning | PyTorch · Transformers · Gradio 5.x | [Live](https://huggingface.co/spaces/Shitanshu06/smart-mcq-solver) · [Code](https://github.com/24f2006167/Smart-MCQ-Solver-DeBERTa) | 🟢 Live |
+| 🎮 | **Core Fusion** | HTML5 Game / Playables | Phaser 3.86 · Vite · YT Playables SDK | [Live](https://core-fusion-nine.vercel.app) | 🟢 Live |
+| 🕹️ | **STS Arcade Tracker** | 3D Viz / Full-Stack | Three.js · R3F · Supabase · Next.js | [Live](https://googlearcadepointscalculator.vercel.app) · [Code](https://github.com/24f2006167/Arcade-Tracker) | 🟢 Live |
+| 🤝 | **MentorBridge** | Full-Stack / ML Matching | Vue 3.5 · FastAPI · Supabase · LightGBM | — | 🔒 Private |
+| 🚆 | **RailPulse** | Distributed Sim / AI | Next.js · FastAPI · Kafka · PostGIS · RAG | [Code](https://github.com/24f2006167/RailPulse) | ✅ Complete |
+| ⚡ | **NEXUS-GRID** | Systems Architecture | Distributed Systems | [Code](https://github.com/24f2006167/NEXUS-GRID) | 🔬 Active |
+| 🤖 | **MCQ Solver (DeBERTa-v3-base)** | NLP / ML Research | PyTorch · Transformers | [Code](https://github.com/24f2006167/Smart-MCQ-Solver-DeBERTa-v3-base) | 🔬 Research |
+| ⚙️ | **TDS GA7 Release Gate** | MLOps / CI-CD | Python · Shell · GitHub Actions | [Code](https://github.com/24f2006167/tds-ga7-release-gate) | 🟡 Course |
+| 🚗 | **Vehicle Parking App V2** | Full-Stack Web | Vue · Python · Flask · SQLite | [Code](https://github.com/24f2006167/Vehicle_parking_app_V2) | ✅ Complete |
+| 📊 | **Marketing Customer Segmentation** | Data Science | Python · scikit-learn · Pandas · Seaborn | [Code](https://github.com/24f2006167/marketing-customer-segmentation-dashboard) | ✅ Complete |
+| 🛒 | **Retail Sales Analytics** | Data Analysis | Python · Jupyter · Matplotlib | [Code](https://github.com/24f2006167/retail-sales-analytics) | ✅ Complete |
+| 💬 | **Comment Category Prediction** | NLP / Kaggle | Python · scikit-learn · Jupyter | [Code](https://github.com/24f2006167/comment-category-prediction) | ✅ Complete |
+<!-- ALL_PROJECTS:END -->
 
----
+<br/>
+
+<details>
+<summary><strong>🕒 Recently Pushed &amp; ⚡ Live Activity Feed</strong> — auto-synced hourly from GitHub</summary>
+
+<br/>
+
+### Recently Pushed Repositories
+
+<!-- RECENT:START -->
+| Repository | Stack | Last push |
+|---|---|---|
+| [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) | Next.js 16.5 · React 19 · R3F · Three.js | `2026-12-09` |
+| [NEXUS-GRID](https://github.com/24f2006167/NEXUS-GRID) | Distributed Systems | `2026-10-07` |
+| [RailPulse](https://github.com/24f2006167/RailPulse) | Next.js · FastAPI · Kafka · PostGIS · RAG | `2026-09-26` |
+| [STS Arcade Tracker](https://github.com/24f2006167/Arcade-Tracker) | Three.js · R3F · Supabase · Next.js | `2026-09-17` |
+| [Nexvora Career Platform](https://github.com/24f2006167/career-platform-backend) | Next.js 16 · FastAPI · PostgreSQL 16 | `2026-08-18` |
+<!-- RECENT:END -->
+
+### Live Public Activity
+
+<!-- FEED:START -->
+| When | Activity | Repository |
+|---|---|---|
+| 2d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 2d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+<!-- FEED:END -->
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack & Skills
 
@@ -178,35 +258,25 @@ Core: ML, Statistics, Algorithms, System Design
 | Domain | Technologies |
 |--------|-------------|
 | **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css&perline=6" height="40"/> |
-| **AI / ML / NLP** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&perline=6" height="40"/> &nbsp; ![HuggingFace](https://img.shields.io/badge/🤗_Transformers-FFD21E?style=flat-square) &nbsp; ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square) |
-| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,sqlite&perline=6" height="40"/> &nbsp; ![pgvector](https://img.shields.io/badge/pgvector-0064a5?style=flat-square) &nbsp; ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens) |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs&perline=6" height="40"/> |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,linux,vscode&perline=6" height="40"/> &nbsp; ![GH Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) |
+| **AI / ML / NLP** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&perline=6" height="40"/> &nbsp; ![HuggingFace](https://img.shields.io/badge/🤗_Transformers-FFD21E?style=flat-square) &nbsp; ![LightGBM](https://img.shields.io/badge/LightGBM-22C55E?style=flat-square) &nbsp; ![Gradio](https://img.shields.io/badge/Gradio_5.x-FF7C00?style=flat-square) |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,redis,supabase,sqlite&perline=6" height="40"/> &nbsp; ![pgvector](https://img.shields.io/badge/pgvector-0064a5?style=flat-square) &nbsp; ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens) |
+| **Frontend, 3D & Game** | <img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind,threejs&perline=6" height="40"/> &nbsp; ![Phaser 3](https://img.shields.io/badge/Phaser_3.86-8B5CF6?style=flat-square) |
+| **DevOps, Testing & Cloud** | <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,linux,vscode&perline=6" height="40"/> &nbsp; ![GH Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) &nbsp; ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
 | **Data Science** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) &nbsp; ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy) &nbsp; ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square) &nbsp; ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square) &nbsp; ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api?username=24f2006167&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&custom_title=Shitanshu's+GitHub+Stats" alt="GitHub Stats"/>
-&nbsp;
-<img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=24f2006167&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img src="assets/dashboard.svg" width="100%" alt="Animated GitHub Analytics Dashboard"/>
 
-</div>
+<br/><br/>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=24f2006167&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&ring=7C3AED&fire=FF6B6B&currStreakLabel=7C3AED" alt="GitHub Streak"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=24f2006167&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution+Activity+Graph" width="95%" alt="Contribution Activity Graph"/>
+<img src="https://streak-stats.demolab.com?user=24f2006167&theme=tokyonight&hide_border=true&background=0B1221&date_format=j%20M%5B%20Y%5D&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8" alt="GitHub Streak"/>
 
 </div>
 
@@ -216,19 +286,23 @@ Core: ML, Statistics, Algorithms, System Design
 
 <div align="center">
 
-![IIT Madras](https://img.shields.io/badge/🎓_IIT_Madras-BS_Data_Science_%26_Applications-7C3AED?style=for-the-badge)
-
+![IIT Madras](https://img.shields.io/badge/🎓_IIT_Madras-BS_Data_Science_%26_Applications-0F172A?style=for-the-badge)
 ![MAP@3](https://img.shields.io/badge/🥇_DeBERTa--v3_MCQ_Solver-MAP@3%3A_1.0000_(Perfect)-22c55e?style=for-the-badge)
-![Vercel](https://img.shields.io/badge/🚀_Live_AI_Apps-Deployed_on_Vercel_%2B_HuggingFace-0070F3?style=for-the-badge)
-![252 Commits](https://img.shields.io/badge/📈_252_Contributions-2026_GitHub_Activity-f59e0b?style=for-the-badge)
 
-![JobFit AI](https://img.shields.io/badge/💼_JobFit_AI-Hybrid_RRF_%7C_BM25_%2B_pgvector-ec4899?style=for-the-badge)
+<!-- ACHIEVEMENT_STATS:START -->
+![Live Apps](https://img.shields.io/badge/🚀_Live_Apps-6_Deployed_on_Vercel_%2B_HF-0284C7?style=for-the-badge)
+![Activity](https://img.shields.io/badge/📈_235_Contributions-Last_12_Months-0EA5E9?style=for-the-badge)
+![Top Language](https://img.shields.io/badge/🐍_Python_79.1%25-Across_31_Public_Repos-14B8A6?style=for-the-badge)
+<!-- ACHIEVEMENT_STATS:END -->
+
+![JobFit AI](https://img.shields.io/badge/💼_JobFit_AI-Hybrid_RRF_%7C_BM25_%2B_pgvector-0284C7?style=for-the-badge)
 ![Nexvora](https://img.shields.io/badge/🌐_Nexvora-1000%2B_DSA_Problems_%7C_34_Day_Curriculum-3b82f6?style=for-the-badge)
-![Python](https://img.shields.io/badge/🐍_Python_Dominant-79.49%25_across_30+_repos-3776AB?style=for-the-badge)
+![Core Fusion](https://img.shields.io/badge/🎮_Core_Fusion-YouTube_Playables_%7C_Phaser_3.86-EF4444?style=for-the-badge)
+![MentorBridge](https://img.shields.io/badge/🤝_MentorBridge-LightGBM_%2B_BM25_%7C_237_Tests-10B981?style=for-the-badge)
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🤝 Let's Connect
 
@@ -236,16 +310,16 @@ Core: ML, Statistics, Algorithms, System Design
 
 | Platform | Link |
 |----------|------|
+| 🌐 **3D Portfolio** | [shitanshu-portfolio.vercel.app](https://shitanshu-portfolio.vercel.app) — Interactive Workbench |
 | 💼 **LinkedIn** | [shitanshu-chaurasiya-417009339](https://www.linkedin.com/in/shitanshu-chaurasiya-417009339) |
 | 🤗 **HuggingFace** | [Shitanshu06](https://huggingface.co/Shitanshu06) — Fine-tuned DeBERTa-v3 models |
-| 📊 **Kaggle** | [Kaggle Profile](https://www.kaggle.com) — Data Science competitions |
 | 📧 **Email** | [24f2006167@ds.study.iitm.ac.in](mailto:24f2006167@ds.study.iitm.ac.in) |
 | 🚀 **JobFit AI** | [jobfit-ai-gilt.vercel.app](https://jobfit-ai-gilt.vercel.app) — Live App |
 | 🌐 **Nexvora** | [career-platform-backend.vercel.app](https://career-platform-backend.vercel.app) — Live Platform |
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🎮 Contribution Snake
 
@@ -269,22 +343,28 @@ Core: ML, Statistics, Algorithms, System Design
 
 <br/>
 
-![Stats](https://img.shields.io/badge/252_Contributions-2026-7C3AED?style=flat-square)
+<!-- STATS_FOOTER:START -->
+![Stats](https://img.shields.io/badge/235_Contributions-12_Months-0284C7?style=flat-square)
 &nbsp;
-![Repos](https://img.shields.io/badge/30_Repositories-Public-7C3AED?style=flat-square)
+![Repos](https://img.shields.io/badge/31_Repositories-Public-0284C7?style=flat-square)
 &nbsp;
-![Commits](https://img.shields.io/badge/191%2B_Commits-2026-7C3AED?style=flat-square)
+![Commits](https://img.shields.io/badge/205_Commits-12_Months-0284C7?style=flat-square)
 &nbsp;
-![Python](https://img.shields.io/badge/Python-79.49%25-7C3AED?style=flat-square&logo=python&logoColor=white)
+![Top Language](https://img.shields.io/badge/Python-79.1%25-0284C7?style=flat-square&logo=python&logoColor=white)
+<!-- STATS_FOOTER:END -->
 
 <br/>
 
 ---
 
-<sub>⚡ Designed & engineered by <strong>Shitanshu Chaurasiya</strong> · Updated August 2026 · Open to opportunities 🚀</sub>
+<!-- UPDATED_AT:START -->
+<sub>⚡ Designed &amp; engineered by <strong>Shitanshu Chaurasiya</strong> · Updated December 2026 · Auto-synced via GitHub Actions 🚀</sub>
+<!-- UPDATED_AT:END -->
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shitanshu-chaurasiya-417009339)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0f172a,100:060913&height=115&section=footer&reversal=true&animation=twinkling" width="100%" alt="Footer"/>
 
 </div>

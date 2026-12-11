@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128" role="img" aria-label="End-to-end AI and full-stack engineering pipeline">
+  <defs>
+    <linearGradient id="pipe-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame-clip">
+      <rect width="880" height="128" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .dot-pulse { animation: dotPulse 2s ease-in-out infinite; }
+    .packet-1 { animation: packet1 3.6s linear infinite; }
+    .packet-2 { animation: packet2 3.6s linear infinite; animation-delay: 1.2s; }
+    .packet-3 { animation: packet3 3.6s linear infinite; animation-delay: 2.4s; }
+    .top-sweep { animation: topSweep 5s linear infinite; }
+    @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes packet1 { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(28px); opacity: 0; } }
+    @keyframes packet2 { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(28px); opacity: 0; } }
+    @keyframes packet3 { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(28px); opacity: 0; } }
+    @keyframes topSweep { from { transform: translateX(-220px); } to { transform: translateX(920px); } }
+    @media (prefers-reduced-motion: reduce) { .dot-pulse, .packet-1, .packet-2, .packet-3, .top-sweep { animation: none; } }
+  </style>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="880" height="128" fill="#060913"/>
+    <rect class="top-sweep" x="0" y="0" width="220" height="2" fill="url(#pipe-beam)"/>
+
+    <!-- Header -->
+    <text x="20" y="25" fill="#94a3b8" font-family="'IBM Plex Mono','JetBrains Mono',Menlo,monospace" font-size="11">END-TO-END BUILD PIPELINE</text>
+    <text x="860" y="25" fill="#38bdf8" font-family="'IBM Plex Mono','JetBrains Mono',Menlo,monospace" font-size="11" text-anchor="end">MODEL → API → UI → CI/CD</text>
+
+    <!-- Connector tracks between 4 cards -->
+    <line x1="214" y1="74" x2="242" y2="74" stroke="#1e293b" stroke-width="2"/>
+    <circle class="packet-1" cx="214" cy="74" r="3" fill="#38bdf8"/>
+
+    <line x1="432" y1="74" x2="460" y2="74" stroke="#1e293b" stroke-width="2"/>
+    <circle class="packet-2" cx="432" cy="74" r="3" fill="#2dd4bf"/>
+
+    <line x1="650" y1="74" x2="678" y2="74" stroke="#1e293b" stroke-width="2"/>
+    <circle class="packet-3" cx="650" cy="74" r="3" fill="#38bdf8"/>
+
+    <!-- Stage 01 -->
+    <rect x="20" y="38" width="194" height="72" rx="8" fill="#0b1221" stroke="#1e293b" stroke-width="1"/>
+    <circle class="dot-pulse" cx="34" cy="54" r="3.5" fill="#38bdf8"/>
+    <text x="44" y="57" fill="#38bdf8" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10.5">01 · MODEL &amp; NLP</text>
+    <text x="32" y="79" fill="#f8fafc" font-family="'Space Grotesk','Inter',sans-serif" font-size="13.5" font-weight="600">PyTorch &amp; LightGBM</text>
+    <text x="32" y="97" fill="#94a3b8" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10">DeBERTa-v3 · MAP@3 1.0</text>
+
+    <!-- Stage 02 -->
+    <rect x="238" y="38" width="194" height="72" rx="8" fill="#0b1221" stroke="#1e293b" stroke-width="1"/>
+    <circle class="dot-pulse" style="animation-delay:0.4s" cx="252" cy="54" r="3.5" fill="#2dd4bf"/>
+    <text x="262" y="57" fill="#2dd4bf" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10.5">02 · RETRIEVAL &amp; API</text>
+    <text x="250" y="79" fill="#f8fafc" font-family="'Space Grotesk','Inter',sans-serif" font-size="13.5" font-weight="600">FastAPI &amp; Hybrid RRF</text>
+    <text x="250" y="97" fill="#94a3b8" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10">BM25 · pgvector · Redis</text>
+
+    <!-- Stage 03 -->
+    <rect x="456" y="38" width="194" height="72" rx="8" fill="#0b1221" stroke="#1e293b" stroke-width="1"/>
+    <circle class="dot-pulse" style="animation-delay:0.8s" cx="470" cy="54" r="3.5" fill="#38bdf8"/>
+    <text x="480" y="57" fill="#38bdf8" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10.5">03 · FRONTEND &amp; 3D</text>
+    <text x="468" y="79" fill="#f8fafc" font-family="'Space Grotesk','Inter',sans-serif" font-size="13.5" font-weight="600">Next.js 16 &amp; WebGL</text>
+    <text x="468" y="97" fill="#94a3b8" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10">React 19 · R3F · Phaser 3</text>
+
+    <!-- Stage 04 -->
+    <rect x="674" y="38" width="186" height="72" rx="8" fill="#0b1221" stroke="#1e293b" stroke-width="1"/>
+    <circle class="dot-pulse" style="animation-delay:1.2s" cx="688" cy="54" r="3.5" fill="#2dd4bf"/>
+    <text x="698" y="57" fill="#2dd4bf" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10.5">04 · INFRA &amp; QA</text>
+    <text x="686" y="79" fill="#f8fafc" font-family="'Space Grotesk','Inter',sans-serif" font-size="13.5" font-weight="600">Docker &amp; CI/CD</text>
+    <text x="686" y="97" fill="#94a3b8" font-family="'IBM Plex Mono',Menlo,monospace" font-size="10">Playwright · GH Actions</text>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="127" rx="12" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>
