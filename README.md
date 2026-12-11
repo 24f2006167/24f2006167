@@ -5,17 +5,17 @@
 ═══════════════════════════════════════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e0f2fe,50:bae6fd,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=0f172a&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling"/>
-  <img alt="Shitanshu Chaurasiya Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a%2C50:1e3a8a%2C100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e0f2fe%2C50:bae6fd%2C100:38bdf8&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=0f172a&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling"/>
+  <img alt="Shitanshu Chaurasiya Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a%2C50:1e3a8a%2C100:0284c7&height=200&section=header&text=Shitanshu%20Chaurasiya&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=AI%20Systems%20%7C%20ML%20%7C%20Full-Stack%20Engineer%20%7C%20IIT%20Madras%20BS&descAlignY=60&descSize=17&animation=twinkling" width="100%"/>
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=760&lines=🚀+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;🧠+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+🏆;🎯+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;🚀+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;🌐+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;🎓+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=%F0%9F%9A%80+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;%F0%9F%A7%A0+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+%F0%9F%8F%86;%F0%9F%8E%AF+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;%E2%9A%A1+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;%F0%9F%8C%90+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;%F0%9F%8E%93+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=760&lines=%F0%9F%9A%80+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;%F0%9F%A7%A0+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+%F0%9F%8F%86;%F0%9F%8E%AF+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;%E2%9A%A1+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;%F0%9F%8C%90+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;%F0%9F%8E%93+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=760&lines=%F0%9F%9A%80+Building+Production+AI%2C+NLP+%26+Full-Stack+Systems;%F0%9F%A7%A0+Fine-tuning+DeBERTa-v3+%7C+MAP%403%3A+1.0000+%F0%9F%8F%86;%F0%9F%8E%AF+JobFit+AI+%7C+Hybrid+RRF+%2B+4-Pillar+ATS+Engine;%E2%9A%A1+Nexvora+%7C+1%2C000%2B+DSA+Problem+Online+Judge;%F0%9F%8C%90+3D+WebGL+Portfolio+%26+YouTube+Playables+Games;%F0%9F%8E%93+IIT+Madras+BS+in+Data+Science+%26+Applications"/>
 </picture>
 
 <br/>
@@ -386,9 +386,9 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shitanshu-chaurasiya-417009339)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:161b22,100:0d1117&height=115&section=footer&reversal=true&animation=twinkling"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:bae6fd,100:e0f2fe&height=115&section=footer&reversal=true&animation=twinkling"/>
-  <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:161b22,100:0d1117&height=115&section=footer&reversal=true&animation=twinkling" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7%2C50:1e3a8a%2C100:0f172a&height=115&section=footer&reversal=true&animation=twinkling"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8%2C50:bae6fd%2C100:e0f2fe&height=115&section=footer&reversal=true&animation=twinkling"/>
+  <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7%2C50:1e3a8a%2C100:0f172a&height=115&section=footer&reversal=true&animation=twinkling" width="100%"/>
 </picture>
 
 </div>
