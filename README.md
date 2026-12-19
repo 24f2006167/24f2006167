@@ -267,11 +267,11 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <!-- FEED:START -->
 | When | Activity | Repository |
 |---|---|---|
-| 1d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 1d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 6d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
-| 9d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
-| 9d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 2d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 2d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 7d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
+| 10d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 10d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
 <!-- FEED:END -->
 
 </details>
