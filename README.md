@@ -35,9 +35,9 @@
 &nbsp;
 ![Repos](https://img.shields.io/badge/PUBLIC%20REPOS-34-0284c7?style=flat-square)
 &nbsp;
-![Commits 2026](https://img.shields.io/badge/COMMITS%20(12%20MO)-222-0284c7?style=flat-square)
+![Commits 2026](https://img.shields.io/badge/COMMITS%20(12%20MO)-225-0284c7?style=flat-square)
 &nbsp;
-![Contributions](https://img.shields.io/badge/CONTRIBUTIONS%20(12%20MO)-255-0284c7?style=flat-square)
+![Contributions](https://img.shields.io/badge/CONTRIBUTIONS%20(12%20MO)-258-0284c7?style=flat-square)
 <!-- STATS_TOP:END -->
 
 </div>
@@ -267,7 +267,7 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <!-- RECENT:START -->
 | Repository | Stack | Last push |
 |---|---|---|
-| [Ridepick App](https://github.com/24f2006167/ridepick-app) | HTML | `2026-12-21` |
+| [Ridepick App](https://github.com/24f2006167/ridepick-app) | HTML | `2026-12-22` |
 | [Khetimitra](https://github.com/24f2006167/khetimitra) | JavaScript | `2026-12-17` |
 | [Quizsolver](https://github.com/24f2006167/quizsolver) | HTML | `2026-12-15` |
 | [JobFit AI](https://github.com/24f2006167/jobfit-ai) | Next.js 14 · FastAPI · pgvector · Redis | `2026-12-12` |
@@ -279,11 +279,11 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <!-- FEED:START -->
 | When | Activity | Repository |
 |---|---|---|
-| 4d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 4d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 9d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
-| 12d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
-| 12d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 5d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 5d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 10d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
+| 13d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 13d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
 <!-- FEED:END -->
 
 </details>
@@ -338,8 +338,8 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 
 <!-- ACHIEVEMENT_STATS:START -->
 ![Live Apps](https://img.shields.io/badge/🚀_Live_Apps-8_Deployed_on_Vercel_%2B_HF-0284C7?style=for-the-badge)
-![Activity](https://img.shields.io/badge/📈_255_Contributions-Last_12_Months-0EA5E9?style=for-the-badge)
-![Top Language](https://img.shields.io/badge/🐍_Python_79.0%25-Across_34_Public_Repos-14B8A6?style=for-the-badge)
+![Activity](https://img.shields.io/badge/📈_258_Contributions-Last_12_Months-0EA5E9?style=for-the-badge)
+![Top Language](https://img.shields.io/badge/🐍_Python_77.5%25-Across_34_Public_Repos-14B8A6?style=for-the-badge)
 <!-- ACHIEVEMENT_STATS:END -->
 
 ![JobFit AI](https://img.shields.io/badge/💼_JobFit_AI-Hybrid_RRF_%7C_BM25_%2B_pgvector-0284C7?style=for-the-badge)
@@ -391,13 +391,13 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <br/>
 
 <!-- STATS_FOOTER:START -->
-![Stats](https://img.shields.io/badge/255_Contributions-12_Months-0284C7?style=flat-square)
+![Stats](https://img.shields.io/badge/258_Contributions-12_Months-0284C7?style=flat-square)
 &nbsp;
 ![Repos](https://img.shields.io/badge/34_Repositories-Public-0284C7?style=flat-square)
 &nbsp;
-![Commits](https://img.shields.io/badge/222_Commits-12_Months-0284C7?style=flat-square)
+![Commits](https://img.shields.io/badge/225_Commits-12_Months-0284C7?style=flat-square)
 &nbsp;
-![Top Language](https://img.shields.io/badge/Python-79.0%25-0284C7?style=flat-square&logo=python&logoColor=white)
+![Top Language](https://img.shields.io/badge/Python-77.5%25-0284C7?style=flat-square&logo=python&logoColor=white)
 <!-- STATS_FOOTER:END -->
 
 <br/>
