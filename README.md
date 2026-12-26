@@ -281,10 +281,10 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 |---|---|---|
 | 3d ago | 🏷️ Published release | [Ridepick App](https://github.com/24f2006167/ridepick-app) |
 | 3d ago | ⬆️ Pushed 1 commit | [Ridepick App](https://github.com/24f2006167/ridepick-app) |
-| 8d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 8d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 13d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
-| 16d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 9d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 9d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 14d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
+| 17d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
 <!-- FEED:END -->
 
 </details>
