@@ -33,11 +33,11 @@
 <!-- STATS_TOP:START -->
 ![Profile Views](https://komarev.com/ghpvc/?username=24f2006167&color=0284c7&style=flat-square&label=PROFILE+VIEWS)
 &nbsp;
-![Repos](https://img.shields.io/badge/PUBLIC%20REPOS-33-0284c7?style=flat-square)
+![Repos](https://img.shields.io/badge/PUBLIC%20REPOS-34-0284c7?style=flat-square)
 &nbsp;
-![Commits 2026](https://img.shields.io/badge/COMMITS%20(12%20MO)-217-0284c7?style=flat-square)
+![Commits 2026](https://img.shields.io/badge/COMMITS%20(12%20MO)-227-0284c7?style=flat-square)
 &nbsp;
-![Contributions](https://img.shields.io/badge/CONTRIBUTIONS%20(12%20MO)-249-0284c7?style=flat-square)
+![Contributions](https://img.shields.io/badge/CONTRIBUTIONS%20(12%20MO)-260-0284c7?style=flat-square)
 <!-- STATS_TOP:END -->
 
 </div>
@@ -205,6 +205,17 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <!-- AUTO_FEATURED:START -->
 ---
 
+### ✨ Briefready
+
+[![Live App](https://img.shields.io/badge/▲%20LIVE%20APP-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://briefready-drab-pi.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24f2006167/briefready)
+
+> Know what to ask before you give a price. Turns a vague client message into a clear brief and the right questions to send.
+
+`TypeScript`
+
+---
+
 ### ✨ Quizsolver
 
 [![Live App](https://img.shields.io/badge/▲%20LIVE%20APP-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://24f2006167.github.io/quizsolver/)
@@ -239,6 +250,7 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 | 📊 | **Marketing Customer Segmentation** | Data Science | Python · scikit-learn · Pandas · Seaborn | [Code](https://github.com/24f2006167/marketing-customer-segmentation-dashboard) | ✅ Complete |
 | 🛒 | **Retail Sales Analytics** | Data Analysis | Python · Jupyter · Matplotlib | [Code](https://github.com/24f2006167/retail-sales-analytics) | ✅ Complete |
 | 💬 | **Comment Category Prediction** | NLP / Kaggle | Python · scikit-learn · Jupyter | [Code](https://github.com/24f2006167/comment-category-prediction) | ✅ Complete |
+| 📦 | **Briefready** | TypeScript Project | TypeScript | [Live](https://briefready-drab-pi.vercel.app) · [Code](https://github.com/24f2006167/briefready) | 🟢 Live |
 | 📦 | **Khetimitra** | JavaScript Project | JavaScript | [Code](https://github.com/24f2006167/khetimitra) | 🔬 Active |
 | 📦 | **Quizsolver** | HTML Project | HTML | [Live](https://24f2006167.github.io/quizsolver/) · [Code](https://github.com/24f2006167/quizsolver) | 🟢 Live |
 <!-- ALL_PROJECTS:END -->
@@ -255,11 +267,11 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <!-- RECENT:START -->
 | Repository | Stack | Last push |
 |---|---|---|
+| [Briefready](https://github.com/24f2006167/briefready) | TypeScript | `2026-12-31` |
 | [Khetimitra](https://github.com/24f2006167/khetimitra) | JavaScript | `2026-12-17` |
 | [Quizsolver](https://github.com/24f2006167/quizsolver) | HTML | `2026-12-15` |
 | [JobFit AI](https://github.com/24f2006167/jobfit-ai) | Next.js 14 · FastAPI · pgvector · Redis | `2026-12-12` |
 | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) | Next.js 16.5 · React 19 · R3F · Three.js | `2026-12-09` |
-| [NEXUS-GRID](https://github.com/24f2006167/NEXUS-GRID) | Distributed Systems | `2026-10-07` |
 <!-- RECENT:END -->
 
 ### Live Public Activity
@@ -269,9 +281,9 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 |---|---|---|
 | 13d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
 | 13d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 18d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
-| 21d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
-| 21d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 19d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
+| 22d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 22d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
 <!-- FEED:END -->
 
 </details>
@@ -325,9 +337,9 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 ![MAP@3](https://img.shields.io/badge/🥇_DeBERTa--v3_MCQ_Solver-MAP@3%3A_1.0000_(Perfect)-22c55e?style=for-the-badge)
 
 <!-- ACHIEVEMENT_STATS:START -->
-![Live Apps](https://img.shields.io/badge/🚀_Live_Apps-7_Deployed_on_Vercel_%2B_HF-0284C7?style=for-the-badge)
-![Activity](https://img.shields.io/badge/📈_249_Contributions-Last_12_Months-0EA5E9?style=for-the-badge)
-![Top Language](https://img.shields.io/badge/🐍_Python_79.0%25-Across_33_Public_Repos-14B8A6?style=for-the-badge)
+![Live Apps](https://img.shields.io/badge/🚀_Live_Apps-8_Deployed_on_Vercel_%2B_HF-0284C7?style=for-the-badge)
+![Activity](https://img.shields.io/badge/📈_260_Contributions-Last_12_Months-0EA5E9?style=for-the-badge)
+![Top Language](https://img.shields.io/badge/🐍_Python_78.9%25-Across_34_Public_Repos-14B8A6?style=for-the-badge)
 <!-- ACHIEVEMENT_STATS:END -->
 
 ![JobFit AI](https://img.shields.io/badge/💼_JobFit_AI-Hybrid_RRF_%7C_BM25_%2B_pgvector-0284C7?style=for-the-badge)
@@ -379,13 +391,13 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <br/>
 
 <!-- STATS_FOOTER:START -->
-![Stats](https://img.shields.io/badge/249_Contributions-12_Months-0284C7?style=flat-square)
+![Stats](https://img.shields.io/badge/260_Contributions-12_Months-0284C7?style=flat-square)
 &nbsp;
-![Repos](https://img.shields.io/badge/33_Repositories-Public-0284C7?style=flat-square)
+![Repos](https://img.shields.io/badge/34_Repositories-Public-0284C7?style=flat-square)
 &nbsp;
-![Commits](https://img.shields.io/badge/217_Commits-12_Months-0284C7?style=flat-square)
+![Commits](https://img.shields.io/badge/227_Commits-12_Months-0284C7?style=flat-square)
 &nbsp;
-![Top Language](https://img.shields.io/badge/Python-79.0%25-0284C7?style=flat-square&logo=python&logoColor=white)
+![Top Language](https://img.shields.io/badge/Python-78.9%25-0284C7?style=flat-square&logo=python&logoColor=white)
 <!-- STATS_FOOTER:END -->
 
 <br/>
