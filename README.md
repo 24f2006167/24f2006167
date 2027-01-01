@@ -279,12 +279,12 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <!-- FEED:START -->
 | When | Activity | Repository |
 |---|---|---|
-| 20h ago | 🆕 Created branch | [Briefready](https://github.com/24f2006167/briefready) |
-| 14d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 14d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 19d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
-| 22d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
-| 22d ago | ⬆️ Pushed 1 commit | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
+| 1d ago | ⬆️ Pushed 1 commit | [Briefready](https://github.com/24f2006167/briefready) |
+| 1d ago | 🆕 Created branch | [Briefready](https://github.com/24f2006167/briefready) |
+| 15d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 15d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 20d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
+| 23d ago | 🆕 Created branch | [Engineering Portfolio](https://github.com/24f2006167/shitanshu-portfolio) |
 <!-- FEED:END -->
 
 </details>
