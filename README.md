@@ -279,12 +279,12 @@ Core: Machine Learning, Deep Learning, Statistics, Algorithms, System Design
 <!-- FEED:START -->
 | When | Activity | Repository |
 |---|---|---|
+| 2d ago | ⬆️ Pushed 1 commit | [Briefready](https://github.com/24f2006167/briefready) |
 | 1d ago | ⬆️ Pushed 1 commit | [Briefready](https://github.com/24f2006167/briefready) |
-| 1d ago | ⬆️ Pushed 1 commit | [Briefready](https://github.com/24f2006167/briefready) |
-| 1d ago | 🆕 Created branch | [Briefready](https://github.com/24f2006167/briefready) |
-| 15d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 15d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
-| 20d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
+| 2d ago | 🆕 Created branch | [Briefready](https://github.com/24f2006167/briefready) |
+| 16d ago | 🆕 Created branch | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 16d ago | ⬆️ Pushed 1 commit | [Khetimitra](https://github.com/24f2006167/khetimitra) |
+| 21d ago | ⬆️ Pushed 1 commit | [JobFit AI](https://github.com/24f2006167/jobfit-ai) |
 <!-- FEED:END -->
 
 </details>
